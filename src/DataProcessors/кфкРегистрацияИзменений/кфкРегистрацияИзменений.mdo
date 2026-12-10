@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="80715ae2-be37-4fc0-bfa8-3bb5060d7632" extendedConfigurationObject="2bb53325-dcf8-43ab-a383-ae1d6e01a928">
+  <producedTypes>
+    <objectType typeId="505b309c-7a5a-40df-a16a-6c4142884360" valueTypeId="cb1457f4-3b36-492a-9a6b-1e743ea0f3cf"/>
+    <managerType typeId="cf204bca-c516-4b59-a8c3-3c5c118226a5" valueTypeId="94ef978d-c3f7-4299-a2f5-ecb56e2d6b7e"/>
+  </producedTypes>
+  <name>кфкРегистрацияИзменений</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <useStandardCommands>true</useStandardCommands>
+  <forms uuid="cfaf83de-cd56-4001-8c32-94fdccf7f9cb" extendedConfigurationObject="4ea788eb-ede1-49a5-ba3d-0727082e1a1e">
+    <name>Форма</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:DataProcessor>

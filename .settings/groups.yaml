@@ -22,6 +22,7 @@ groups:
   - CommonModule.Обр_кфкИнтеграция_МО
   - CommonModule.Обр_кфкПанельАдминистрирования_ММ
   - CommonModule.Обр_кфкРегистрацияИзменений_ММ
+  - CommonModule.Обр_кфкРегистрацияИзменений_МФКлиент
   description: null
   name: Обработки
   order: 2
@@ -55,6 +56,7 @@ groups:
   - CommonModule.ДлительныеОперации
   - CommonModule.кфкИнтеграцияСлужебный
   - CommonModule.кфкИнтеграцияСлужебныйПовтИсп
+  - CommonModule.кфкОбменДаннымиXDTOСервер
   - CommonModule.кфкОбработкаСобытийСлужебный
   - CommonModule.кфкОбщегоНазначенияСлужебный
   - CommonModule.кфкФоновыеОперацииСлужебный

@@ -48,6 +48,7 @@
   <commonModules>CommonModule.Обр_кфкИнтеграция_МО</commonModules>
   <commonModules>CommonModule.Обр_кфкПанельАдминистрирования_ММ</commonModules>
   <commonModules>CommonModule.Обр_кфкРегистрацияИзменений_ММ</commonModules>
+  <commonModules>CommonModule.Обр_кфкРегистрацияИзменений_МФКлиент</commonModules>
   <commonModules>CommonModule.ОбщегоНазначения</commonModules>
   <commonModules>CommonModule.ОбщегоНазначенияКлиентСервер</commonModules>
   <commonModules>CommonModule.ОМ_кфкИнтеграция</commonModules>
@@ -83,6 +84,7 @@
   <enums>Enum.кфкСобытияРегистрации</enums>
   <enums>Enum.кфкСтатусыСообщений</enums>
   <dataProcessors>DataProcessor.кфкИнтеграция</dataProcessors>
+  <dataProcessors>DataProcessor.кфкРегистрацияИзменений</dataProcessors>
   <dataProcessors>DataProcessor.ют_КомпонентаKafkaДляТестов</dataProcessors>
   <informationRegisters>InformationRegister.кфкВходящиеСообщения</informationRegisters>
   <informationRegisters>InformationRegister.кфкИсходящиеСообщения</informationRegisters>

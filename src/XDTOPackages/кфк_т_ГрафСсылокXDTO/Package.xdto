@@ -56,4 +56,8 @@
 		<property name="dateTime" type="xs:dateTime" lowerBound="0" upperBound="1"/>
 		<property name="dateTimeList" type="xs:dateTime" lowerBound="0" upperBound="2"/>
 	</objectType>
+	<objectType name="ПроверкаОбязательногоNull" ordered="true">
+		<property name="name" type="xs:string" lowerBound="1" upperBound="1" nillable="false"/>
+		<property name="required" type="xs:string" lowerBound="1" upperBound="1" nillable="true"/>
+	</objectType>
 </package>
